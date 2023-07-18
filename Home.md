@@ -1,2 +1,1 @@
-**Welcome**
-To the documentation for the Pisque Brasil projects!
+**Welcome** to the documentation for the Pisque Brasil projects!
