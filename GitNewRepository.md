@@ -1,4 +1,3 @@
------------------------------------------------------------page GitNewRepository-----------------------------------------------------------
 # Creating a new repository
 
 This _wiki_ aims to provide the basic guidelines for creating a **new** repository. The step by step below was created to guide the best way to **create** a project following the adopted pattern.
@@ -15,7 +14,7 @@ This _wiki_ aims to provide the basic guidelines for creating a **new** reposito
 ![Project name](https://raw.githubusercontent.com/psiquebrasil/docs/main/assets/new%20project%20name.png)<br>
 
 3. **Privacy options**<br>
-* The privacy by default is **PRIVATE** but if you are developing a utility lib it can be opened to the community, then leave it as **PUBLIC**.
+* The privacy by default is **PRIVATE** but if you are developing a utility lib it can be opened to the community, then leave it as **PUBLIC**.<br>
 ![Privacy options](https://raw.githubusercontent.com/psiquebrasil/docs/main/assets/privacy%20selection.png)<br>
 
 
